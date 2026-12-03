@@ -18,10 +18,10 @@
 <!-- ===== ABOUT ===== -->
 <p><img src="assets/h-about.svg" width="100%" alt="About Me" /></p>
 
-- 🎓 &nbsp;Computer Science student at **Monash University Malaysia**
+- 🎓 &nbsp;Computer Science (Advanced) student at **Monash University Malaysia**
 - 🔭 &nbsp;Interested in **backend systems · distributed systems · developer tooling**
 - 🛠️ &nbsp;Currently building **[Locus](https://github.com/tlmotan/locus)**, a ride-matching engine in Go
-- 🌱 &nbsp;Currently learning **Go · .NET · Next.js · Spring Boot · C++ · PyTorch · TensorFlow**, plus deep learning, concurrency and multithreading
+- 🌱 &nbsp;Currently learning **Go · .NET · Spring Boot · C++**, plus deep learning, concurrency and multithreading
 - 🤝 &nbsp;Looking to collaborate on **open-source projects** and **hackathons**
 - 🧪 &nbsp;Looking for **testers** for my macro tracker (iPhone + Google account) — open an issue or DM me!
 - 💬 &nbsp;Ask me about **gym, calisthenics, Rubik's Cube**, machine learning, AI, mobile and web apps, Docker, AWS
@@ -33,10 +33,10 @@
 <!-- ===== EXPERIENCE ===== -->
 <p><img src="assets/h-experience.svg" width="100%" alt="Experience" /></p>
 
-| Role | Company | Period |
-| :--- | :--- | :--- |
-| 💾 **Software Engineer Intern** | **[Western Digital](https://www.westerndigital.com)** | Nov 2026 – Feb 2027 |
-| 🖥️ **Full-Stack Developer Intern** | **[FXA Group](https://www.fxa-group.com/about-us)** | Dec 2024 – Feb 2025 |
+| Role | Company | Technologies used | Period |
+| :--- | :--- | :--- | :--- |
+| 💾 **Software Engineer Intern** | **[Western Digital](https://www.westerndigital.com)** | `C#` `ASP.NET` `Docker` | Nov 2026 – Feb 2027 |
+| 🖥️ **Full-Stack Developer Intern** | **[FXA Group](https://www.fxa-group.com/about-us)** | `Angular` `TypeScript` `Postman` `Highcharts` | Dec 2024 – Feb 2025 |
 
 <br/>
 
@@ -47,22 +47,29 @@
 <tr>
 <td><b>Languages</b></td>
 <td>
-<img src="https://img.shields.io/badge/C-0a0e14?style=for-the-badge&logo=c&logoColor=2f81f7" alt="C" />
-<img src="https://img.shields.io/badge/C%2B%2B-0a0e14?style=for-the-badge&logo=cplusplus&logoColor=2f81f7" alt="C++" />
 <img src="https://img.shields.io/badge/Go-0a0e14?style=for-the-badge&logo=go&logoColor=2f81f7" alt="Go" />
-<img src="https://img.shields.io/badge/JavaScript-0a0e14?style=for-the-badge&logo=javascript&logoColor=2f81f7" alt="JavaScript" />
 <img src="https://img.shields.io/badge/Java-0a0e14?style=for-the-badge&logo=openjdk&logoColor=2f81f7" alt="Java" />
+
 <img src="https://img.shields.io/badge/Python-0a0e14?style=for-the-badge&logo=python&logoColor=2f81f7" alt="Python" />
 <img src="https://img.shields.io/badge/TypeScript-0a0e14?style=for-the-badge&logo=typescript&logoColor=2f81f7" alt="TypeScript" />
-<img src="https://img.shields.io/badge/Bash-0a0e14?style=for-the-badge&logo=gnubash&logoColor=2f81f7" alt="Bash" />
-<img src="https://img.shields.io/badge/Haskell-0a0e14?style=for-the-badge&logo=haskell&logoColor=2f81f7" alt="Haskell" />
+
 <img src="https://img.shields.io/badge/HTML5-0a0e14?style=for-the-badge&logo=html5&logoColor=2f81f7" alt="HTML5" />
 <img src="https://img.shields.io/badge/CSS3-0a0e14?style=for-the-badge&logo=css&logoColor=2f81f7" alt="CSS3" />
+<img src="https://img.shields.io/badge/JavaScript-0a0e14?style=for-the-badge&logo=javascript&logoColor=2f81f7" alt="JavaScript" />
+
+<img src="https://img.shields.io/badge/C%2B%2B-0a0e14?style=for-the-badge&logo=cplusplus&logoColor=2f81f7" alt="C++" />
+<img src="https://img.shields.io/badge/C%23-0a0e14?style=for-the-badge&logo=dotnet&logoColor=2f81f7" alt="C#" />
+
+<img src="https://img.shields.io/badge/C-0a0e14?style=for-the-badge&logo=c&logoColor=2f81f7" alt="C" />
+<img src="https://img.shields.io/badge/Bash-0a0e14?style=for-the-badge&logo=gnubash&logoColor=2f81f7" alt="Bash" />
+<img src="https://img.shields.io/badge/Haskell-0a0e14?style=for-the-badge&logo=haskell&logoColor=2f81f7" alt="Haskell" />
+
 </td>
 </tr>
 <tr>
 <td><b>Frameworks &amp; Libraries</b></td>
 <td>
+<img src="https://img.shields.io/badge/ASP.NET-0a0e14?style=for-the-badge&logo=dotnet&logoColor=2f81f7" alt="ASP.NET" />
 <img src="https://img.shields.io/badge/Angular-0a0e14?style=for-the-badge&logo=angular&logoColor=2f81f7" alt="Angular" />
 <img src="https://img.shields.io/badge/React-0a0e14?style=for-the-badge&logo=react&logoColor=2f81f7" alt="React" />
 
@@ -104,17 +111,19 @@
 <tr>
 <td><b>Cloud, DevOps &amp; Infra</b></td>
 <td>
+<img src="https://img.shields.io/badge/Docker-0a0e14?style=for-the-badge&logo=docker&logoColor=2f81f7" alt="Docker" />
+
+<img src="https://img.shields.io/badge/Git-0a0e14?style=for-the-badge&logo=git&logoColor=2f81f7" alt="Git" />
+<img src="https://img.shields.io/badge/GitHub-0a0e14?style=for-the-badge&logo=github&logoColor=2f81f7" alt="GitHub" />
+<img src="https://img.shields.io/badge/GitLab-0a0e14?style=for-the-badge&logo=gitlab&logoColor=2f81f7" alt="GitLab" />
+<img src="https://img.shields.io/badge/GitHub%20Actions-0a0e14?style=for-the-badge&logo=githubactions&logoColor=2f81f7" alt="GitHub Actions" />
 <img src="https://img.shields.io/badge/AWS-0a0e14?style=for-the-badge&logo=amazonwebservices&logoColor=2f81f7" alt="AWS" />
 
 <img src="https://img.shields.io/badge/Cloudflare-0a0e14?style=for-the-badge&logo=cloudflare&logoColor=2f81f7" alt="Cloudflare" />
 <img src="https://img.shields.io/badge/Vercel-0a0e14?style=for-the-badge&logo=vercel&logoColor=2f81f7" alt="Vercel" />
 <img src="https://img.shields.io/badge/Nginx-0a0e14?style=for-the-badge&logo=nginx&logoColor=2f81f7" alt="Nginx" />
-<img src="https://img.shields.io/badge/Docker-0a0e14?style=for-the-badge&logo=docker&logoColor=2f81f7" alt="Docker" />
 <img src="https://img.shields.io/badge/CMake-0a0e14?style=for-the-badge&logo=cmake&logoColor=2f81f7" alt="CMake" />
-<img src="https://img.shields.io/badge/Git-0a0e14?style=for-the-badge&logo=git&logoColor=2f81f7" alt="Git" />
-<img src="https://img.shields.io/badge/GitHub-0a0e14?style=for-the-badge&logo=github&logoColor=2f81f7" alt="GitHub" />
-<img src="https://img.shields.io/badge/GitLab-0a0e14?style=for-the-badge&logo=gitlab&logoColor=2f81f7" alt="GitLab" />
-<img src="https://img.shields.io/badge/GitHub%20Actions-0a0e14?style=for-the-badge&logo=githubactions&logoColor=2f81f7" alt="GitHub Actions" />
+
 
 </td>
 </tr>
@@ -172,7 +181,7 @@ My next project after Locus: **reimplementing Docker** to learn how containers r
 <td width="58%">
 
 ### 🐺 Find Your Pack
-A **real-time icebreaker game** for live events, with QR-based check-in.
+A **real-time icebreaker game** for live events, with QR-based check-in.go
 
 **Highlights:** handled 100+ concurrent players · Supabase Realtime · QR check-in.
 
