@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="230" height="46" viewBox="0 0 230 46" role="img" aria-label="View My Resume">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#0b0b0d"/>
-      <stop offset="0.65" stop-color="#1a0605"/>
-      <stop offset="1" stop-color="#8b0000"/>
+      <stop offset="0" stop-color="#0a0e14"/>
+      <stop offset="0.65" stop-color="#06162e"/>
+      <stop offset="1" stop-color="#0a3069"/>
     </linearGradient>
   </defs>
-  <rect x="1.5" y="1.5" width="227" height="43" rx="21.5" fill="url(#bg)" stroke="#e10600" stroke-width="2"/>
+  <rect x="1.5" y="1.5" width="227" height="43" rx="21.5" fill="url(#bg)" stroke="#2f81f7" stroke-width="2"/>
   <text x="30" y="28.5" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#ffffff">View My Resume</text>
-  <circle cx="200" cy="23" r="14" fill="#e10600"/>
+  <circle cx="200" cy="23" r="14" fill="#2f81f7"/>
   <path d="M195 28l10 -10m-8 0h8v8" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>
