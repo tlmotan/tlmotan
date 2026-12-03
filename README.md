@@ -1,40 +1,230 @@
-[![Resume](resume-button.svg)](https://drive.google.com/file/d/15eStpnFKIrUDaj9Oj8lfNW-6zOpE2Twv/view?usp=sharing)
+<!-- ===== HERO ===== -->
+<p align="center">
+  <img src="assets/banner.svg" width="100%" alt="Hi, I'm Timothy — Software Engineer · Malaysia" />
+</p>
 
-# 💫 About Me:
-I’m looking to collaborate on<br>- Open-source repos/projects, Hackathons<br>- **Testers** for the macro tracker (iPhone + Google account): open an issue or DM me!<br><br>🌱 I’m currently learning<br>- **Languages/Frameworks:** Go, .NET, Next.js, Springboot, C++<br>- **Libraries:** PyTorch, TensorFlow<br>- **Concepts:** Deep Learning, Concurrency, Multithreading <br><br>💬 Ask me about<br>- Gym, Calisthenics, Rubik's Cube<br>- **Technical Interests:** Machine Learning, AI, Mobile Application, Web Application, Docker, AWS<br><br>⚡ Fun fact<br>- Personal best for solving a Rubik's Cube: 13.51 seconds, but I'm very rusty right now.<br>- I have a YouTube Channel with 500+ subs, teaching skinny guys how to bulk up and build muscle like I did.
-<br><br>
+<!-- ===== CONTACTS ===== -->
+<p align="center">
+  <a href="https://instagram.com/timothyzjtan"><img src="assets/btn-instagram.svg" height="36" alt="Instagram" /></a>
+  <a href="https://linkedin.com/in/timothyzjtan"><img src="assets/btn-linkedin.svg" height="36" alt="LinkedIn" /></a>
+  <a href="https://x.com/yotimote"><img src="assets/btn-x.svg" height="36" alt="X" /></a>
+  <a href="https://youtube.com/@timoetan"><img src="assets/btn-youtube.svg" height="36" alt="YouTube" /></a>
+  <a href="mailto:tantimothy44@gmail.com"><img src="assets/btn-email.svg" height="36" alt="Email" /></a>
+</p>
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/timothyzjtan) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/timothyzjtan) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/yotimote) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@@timoetan) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:tantimothy44@gmail.com) 
+<p align="center">
+  <a href="https://drive.google.com/file/d/15eStpnFKIrUDaj9Oj8lfNW-6zOpE2Twv/view?usp=sharing"><img src="resume-button.svg" height="44" alt="View My Resume" /></a>
+</p>
 
-# 💻 Tech Stack:
+<p align="center"><img src="https://komarev.com/ghpvc/?username=tlmotan&label=Profile%20views&color=e10600&style=flat" alt="profile views" /></p>
 
-**Languages**<br>
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Go](https://img.shields.io/badge/go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Bash Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white) ![Haskell](https://img.shields.io/badge/Haskell-5e5086?style=for-the-badge&logo=haskell&logoColor=white) ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white) ![LaTeX](https://img.shields.io/badge/latex-%23008080.svg?style=for-the-badge&logo=latex&logoColor=white)
+<!-- ===== ABOUT ===== -->
+<p><img src="assets/h-about.svg" width="100%" alt="About Me" /></p>
 
-**Frameworks & Libraries**<br>
-![Angular](https://img.shields.io/badge/angular-%23DD0031.svg?style=for-the-badge&logo=angular&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![Vue.js](https://img.shields.io/badge/vue.js-%2335495e.svg?style=for-the-badge&logo=vuedotjs&logoColor=%234FC08D) ![RxJS](https://img.shields.io/badge/rxjs-%23B7178C.svg?style=for-the-badge&logo=reactivex&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![Socket.io](https://img.shields.io/badge/Socket.io-black?style=for-the-badge&logo=socket.io&badgeColor=010101) ![Vitest](https://img.shields.io/badge/-Vitest-252529?style=for-the-badge&logo=vitest&logoColor=FCC72B) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
+- 🎓 &nbsp;Computer Science student at **Monash University Malaysia**
+- 🔭 &nbsp;Interested in **backend systems · distributed systems · developer tooling**
+- 🛠️ &nbsp;Currently building **[Locus](https://github.com/tlmotan/locus)**, a ride-matching engine in Go
+- 🌱 &nbsp;Currently learning **Go · .NET · Next.js · Spring Boot · C++ · PyTorch · TensorFlow**, plus deep learning, concurrency and multithreading
+- 🤝 &nbsp;Looking to collaborate on **open-source projects** and **hackathons**
+- 🧪 &nbsp;Looking for **testers** for my macro tracker (iPhone + Google account) — open an issue or DM me!
+- 💬 &nbsp;Ask me about **gym, calisthenics, Rubik's Cube**, machine learning, AI, mobile and web apps, Docker, AWS
+- 📺 &nbsp;I run a [YouTube channel](https://youtube.com/@timoetan) with 500+ subs, teaching skinny guys how to bulk up and build muscle like I did
+- ⚡ &nbsp;Fun fact: my Rubik's Cube personal best is **13.51 seconds** (I'm very rusty right now)
 
-**Data, ML & Scientific Computing**<br>
-![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![nVIDIA CUDA](https://img.shields.io/badge/cuda-000000.svg?style=for-the-badge&logo=nVIDIA&logoColor=green)
+<br/>
 
-**Databases**<br>
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-3982CE?style=for-the-badge&logo=Prisma&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
+<!-- ===== EXPERIENCE ===== -->
+<p><img src="assets/h-experience.svg" width="100%" alt="Experience" /></p>
 
-**Cloud, DevOps & Infra**<br>
-![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) 
-![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![CMake](https://img.shields.io/badge/CMake-%23008FBA.svg?style=for-the-badge&logo=cmake&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![GitLab CI](https://img.shields.io/badge/gitlab%20CI-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white)
+| Role | Company | Period |
+| :--- | :--- | :--- |
+| 💾 **Software Development (Embedded) Intern** | **Western Digital** | Nov 2026 – Feb 2027 |
+| 🖥️ **Frontend Developer Intern** | **FXA Group** | Dec 2024 – Feb 2025 |
 
-**Hardware**<br>
-![nVIDIA](https://img.shields.io/badge/nVIDIA-%2376B900.svg?style=for-the-badge&logo=nVIDIA&logoColor=white) ![Raspberry Pi](https://img.shields.io/badge/-Raspberry_Pi-C51A4A?style=for-the-badge&logo=Raspberry-Pi) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white)
+<br/>
 
-**Tools & Design**<br>
-![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+<!-- ===== TECH STACK ===== -->
+<p><img src="assets/h-stack.svg" width="100%" alt="Tech Stack" /></p>
 
-# 📊 GitHub Stats:
-<!-- ![](https://github-readme-stats.shion.dev/api?username=tlmotan&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/> -->
+<table>
+<tr>
+<td><b>Languages</b></td>
+<td>
+<img src="https://img.shields.io/badge/C-0b0b0d?style=for-the-badge&logo=c&logoColor=e10600" alt="C" />
+<img src="https://img.shields.io/badge/C%2B%2B-0b0b0d?style=for-the-badge&logo=cplusplus&logoColor=e10600" alt="C++" />
+<img src="https://img.shields.io/badge/Go-0b0b0d?style=for-the-badge&logo=go&logoColor=e10600" alt="Go" />
+<img src="https://img.shields.io/badge/JavaScript-0b0b0d?style=for-the-badge&logo=javascript&logoColor=e10600" alt="JavaScript" />
+<img src="https://img.shields.io/badge/Java-0b0b0d?style=for-the-badge&logo=openjdk&logoColor=e10600" alt="Java" />
+<img src="https://img.shields.io/badge/Python-0b0b0d?style=for-the-badge&logo=python&logoColor=e10600" alt="Python" />
+<img src="https://img.shields.io/badge/TypeScript-0b0b0d?style=for-the-badge&logo=typescript&logoColor=e10600" alt="TypeScript" />
+<img src="https://img.shields.io/badge/Bash-0b0b0d?style=for-the-badge&logo=gnubash&logoColor=e10600" alt="Bash" />
+<img src="https://img.shields.io/badge/Haskell-0b0b0d?style=for-the-badge&logo=haskell&logoColor=e10600" alt="Haskell" />
+<img src="https://img.shields.io/badge/Markdown-0b0b0d?style=for-the-badge&logo=markdown&logoColor=e10600" alt="Markdown" />
+<img src="https://img.shields.io/badge/LaTeX-0b0b0d?style=for-the-badge&logo=latex&logoColor=e10600" alt="LaTeX" />
+</td>
+</tr>
+<tr>
+<td><b>Frameworks &amp; Libraries</b></td>
+<td>
+<img src="https://img.shields.io/badge/Angular-0b0b0d?style=for-the-badge&logo=angular&logoColor=e10600" alt="Angular" />
+<img src="https://img.shields.io/badge/React-0b0b0d?style=for-the-badge&logo=react&logoColor=e10600" alt="React" />
+<img src="https://img.shields.io/badge/React%20Native-0b0b0d?style=for-the-badge&logo=react&logoColor=e10600" alt="React Native" />
+<img src="https://img.shields.io/badge/Next.js-0b0b0d?style=for-the-badge&logo=nextdotjs&logoColor=e10600" alt="Next.js" />
+<img src="https://img.shields.io/badge/Vue.js-0b0b0d?style=for-the-badge&logo=vuedotjs&logoColor=e10600" alt="Vue.js" />
+<img src="https://img.shields.io/badge/RxJS-0b0b0d?style=for-the-badge&logo=reactivex&logoColor=e10600" alt="RxJS" />
+<img src="https://img.shields.io/badge/Node.js-0b0b0d?style=for-the-badge&logo=nodedotjs&logoColor=e10600" alt="Node.js" />
+<img src="https://img.shields.io/badge/Express.js-0b0b0d?style=for-the-badge&logo=express&logoColor=e10600" alt="Express.js" />
+<img src="https://img.shields.io/badge/Django-0b0b0d?style=for-the-badge&logo=django&logoColor=e10600" alt="Django" />
+<img src="https://img.shields.io/badge/JWT-0b0b0d?style=for-the-badge&logo=jsonwebtokens&logoColor=e10600" alt="JWT" />
+<img src="https://img.shields.io/badge/Socket.io-0b0b0d?style=for-the-badge&logo=socketdotio&logoColor=e10600" alt="Socket.io" />
+<img src="https://img.shields.io/badge/Vitest-0b0b0d?style=for-the-badge&logo=vitest&logoColor=e10600" alt="Vitest" />
+<img src="https://img.shields.io/badge/CSS3-0b0b0d?style=for-the-badge&logo=css3&logoColor=e10600" alt="CSS3" />
+<img src="https://img.shields.io/badge/HTML5-0b0b0d?style=for-the-badge&logo=html5&logoColor=e10600" alt="HTML5" />
+</td>
+</tr>
+<tr>
+<td><b>Data, ML &amp; Scientific</b></td>
+<td>
+<img src="https://img.shields.io/badge/Pandas-0b0b0d?style=for-the-badge&logo=pandas&logoColor=e10600" alt="Pandas" />
+<img src="https://img.shields.io/badge/NumPy-0b0b0d?style=for-the-badge&logo=numpy&logoColor=e10600" alt="NumPy" />
+<img src="https://img.shields.io/badge/SciPy-0b0b0d?style=for-the-badge&logo=scipy&logoColor=e10600" alt="SciPy" />
+<img src="https://img.shields.io/badge/Matplotlib-0b0b0d?style=for-the-badge" alt="Matplotlib" />
+<img src="https://img.shields.io/badge/Plotly-0b0b0d?style=for-the-badge&logo=plotly&logoColor=e10600" alt="Plotly" />
+<img src="https://img.shields.io/badge/scikit--learn-0b0b0d?style=for-the-badge&logo=scikitlearn&logoColor=e10600" alt="scikit-learn" />
+<img src="https://img.shields.io/badge/TensorFlow-0b0b0d?style=for-the-badge&logo=tensorflow&logoColor=e10600" alt="TensorFlow" />
+<img src="https://img.shields.io/badge/PyTorch-0b0b0d?style=for-the-badge&logo=pytorch&logoColor=e10600" alt="PyTorch" />
+<img src="https://img.shields.io/badge/CUDA-0b0b0d?style=for-the-badge&logo=nvidia&logoColor=e10600" alt="CUDA" />
+</td>
+</tr>
+<tr>
+<td><b>Databases</b></td>
+<td>
+<img src="https://img.shields.io/badge/MongoDB-0b0b0d?style=for-the-badge&logo=mongodb&logoColor=e10600" alt="MongoDB" />
+<img src="https://img.shields.io/badge/Postgres-0b0b0d?style=for-the-badge&logo=postgresql&logoColor=e10600" alt="Postgres" />
+<img src="https://img.shields.io/badge/SQLite-0b0b0d?style=for-the-badge&logo=sqlite&logoColor=e10600" alt="SQLite" />
+<img src="https://img.shields.io/badge/Redis-0b0b0d?style=for-the-badge&logo=redis&logoColor=e10600" alt="Redis" />
+<img src="https://img.shields.io/badge/Prisma-0b0b0d?style=for-the-badge&logo=prisma&logoColor=e10600" alt="Prisma" />
+<img src="https://img.shields.io/badge/Supabase-0b0b0d?style=for-the-badge&logo=supabase&logoColor=e10600" alt="Supabase" />
+</td>
+</tr>
+<tr>
+<td><b>Cloud, DevOps &amp; Infra</b></td>
+<td>
+<img src="https://img.shields.io/badge/AWS-0b0b0d?style=for-the-badge&logo=amazonwebservices&logoColor=e10600" alt="AWS" />
+<img src="https://img.shields.io/badge/Azure-0b0b0d?style=for-the-badge&logo=microsoftazure&logoColor=e10600" alt="Azure" />
+<img src="https://img.shields.io/badge/Cloudflare-0b0b0d?style=for-the-badge&logo=cloudflare&logoColor=e10600" alt="Cloudflare" />
+<img src="https://img.shields.io/badge/Vercel-0b0b0d?style=for-the-badge&logo=vercel&logoColor=e10600" alt="Vercel" />
+<img src="https://img.shields.io/badge/Nginx-0b0b0d?style=for-the-badge&logo=nginx&logoColor=e10600" alt="Nginx" />
+<img src="https://img.shields.io/badge/Docker-0b0b0d?style=for-the-badge&logo=docker&logoColor=e10600" alt="Docker" />
+<img src="https://img.shields.io/badge/CMake-0b0b0d?style=for-the-badge&logo=cmake&logoColor=e10600" alt="CMake" />
+<img src="https://img.shields.io/badge/Git-0b0b0d?style=for-the-badge&logo=git&logoColor=e10600" alt="Git" />
+<img src="https://img.shields.io/badge/GitHub-0b0b0d?style=for-the-badge&logo=github&logoColor=e10600" alt="GitHub" />
+<img src="https://img.shields.io/badge/GitLab-0b0b0d?style=for-the-badge&logo=gitlab&logoColor=e10600" alt="GitLab" />
+<img src="https://img.shields.io/badge/GitHub%20Actions-0b0b0d?style=for-the-badge&logo=githubactions&logoColor=e10600" alt="GitHub Actions" />
+<img src="https://img.shields.io/badge/GitLab%20CI-0b0b0d?style=for-the-badge&logo=gitlab&logoColor=e10600" alt="GitLab CI" />
+</td>
+</tr>
+<tr>
+<td><b>Hardware</b></td>
+<td>
+<img src="https://img.shields.io/badge/NVIDIA-0b0b0d?style=for-the-badge&logo=nvidia&logoColor=e10600" alt="NVIDIA" />
+<img src="https://img.shields.io/badge/Raspberry%20Pi-0b0b0d?style=for-the-badge&logo=raspberrypi&logoColor=e10600" alt="Raspberry Pi" />
+<img src="https://img.shields.io/badge/Arduino-0b0b0d?style=for-the-badge&logo=arduino&logoColor=e10600" alt="Arduino" />
+</td>
+</tr>
+<tr>
+<td><b>Tools &amp; Design</b></td>
+<td>
+<img src="https://img.shields.io/badge/Figma-0b0b0d?style=for-the-badge&logo=figma&logoColor=e10600" alt="Figma" />
+<img src="https://img.shields.io/badge/Postman-0b0b0d?style=for-the-badge&logo=postman&logoColor=e10600" alt="Postman" />
+</td>
+</tr>
+</table>
 
-![](https://streak-stats.demolab.com/?user=tlmotan&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=tlmotan&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+<br/>
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<!-- ===== FEATURED PROJECTS ===== -->
+<p><img src="assets/h-projects.svg" width="100%" alt="Featured Projects" /></p>
+
+<table>
+<tr>
+<td width="42%">
+<a href="https://github.com/tlmotan/locus"><img src="assets/project-locus.svg" width="100%" alt="Locus" /></a>
+</td>
+<td width="58%">
+
+### 📍 Locus
+A **ride-matching engine** in **Go** that assigns nearby drivers to riders while preventing double-booking.
+
+**Highlights:** concurrency · reservations · matching logic · backend systems design.
+
+`Go` `Concurrency` `Systems Design`
+
+<a href="https://github.com/tlmotan/locus"><img src="https://img.shields.io/badge/View%20Project-e10600?style=for-the-badge&logo=github&logoColor=white" alt="View Project" /></a>
+
+</td>
+</tr>
+
+<tr>
+<td width="58%">
+
+### 🐺 Find Your Pack
+A **real-time icebreaker game** for live events, with QR-based check-in.
+
+**Highlights:** handled 100+ concurrent players · Supabase Realtime · QR check-in.
+
+`Next.js` `TypeScript` `Supabase`
+
+</td>
+<td width="42%">
+<img src="assets/project-find-your-pack.svg" width="100%" alt="Find Your Pack" />
+</td>
+</tr>
+
+<tr>
+<td width="42%">
+<img src="assets/project-macro-tracker.svg" width="100%" alt="AI Macro Tracker" />
+</td>
+<td width="58%">
+
+### 🥗 AI Macro Tracker
+A **serverless meal-logging workflow** built on iOS Shortcuts, Google Apps Script, Gemini and Sheets.
+
+**Highlights:** low-friction logging · automated nutrition tracking · testers wanted (iPhone + Google account).
+
+`iOS Shortcuts` `Apps Script` `Gemini`
+
+</td>
+</tr>
+
+<tr>
+<td width="58%">
+
+### 📦 unboxd.
+A **swap-first marketplace** for blind box collectors.
+
+**Highlights:** discovery · matching · collector-to-collector trade workflows.
+
+`PostgreSQL` `GoTrue` `ChromaDB`
+
+</td>
+<td width="42%">
+<img src="assets/project-unboxd.svg" width="100%" alt="unboxd." />
+</td>
+</tr>
+</table>
+
+<br/>
+
+<!-- ===== GITHUB STATS ===== -->
+<p><img src="assets/h-stats.svg" width="100%" alt="GitHub Stats" /></p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=tlmotan&background=0B0B0D&border=E10600&stroke=E10600&ring=E10600&fire=E10600&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=E10600&sideLabels=FFFFFF&dates=9A9A9A" alt="GitHub streak" />
+  <br/>
+  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=tlmotan&layout=compact&bg_color=0b0b0d&title_color=e10600&text_color=ffffff&border_color=e10600" alt="Most used languages" />
+</p>
+
+<div align="center">
+  <sub>Thanks for visiting</sub>
+</div>
