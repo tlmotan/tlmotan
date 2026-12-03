@@ -38,8 +38,8 @@
 
 | Role | Company | Period |
 | :--- | :--- | :--- |
-| 💾 **Software Development (Embedded) Intern** | **Western Digital** | Nov 2026 – Feb 2027 |
-| 🖥️ **Frontend Developer Intern** | **FXA Group** | Dec 2024 – Feb 2025 |
+| 💾 **Software Engineer Intern** | **[Western Digital](https://www.westerndigital.com)** | Nov 2026 – Feb 2027 |
+| 🖥️ **Full-Stack Developer Intern** | **[FXA Group](https://www.fxa-group.com/about-us)** | Dec 2024 – Feb 2025 |
 
 <br/>
 
@@ -168,6 +168,25 @@ A **ride-matching engine** in **Go** that assigns nearby drivers to riders while
 <tr>
 <td width="58%">
 
+### 🐳 Docker, from scratch &nbsp;<img src="https://img.shields.io/badge/Upcoming-e10600?style=flat-square" alt="Upcoming" />
+My next project after Locus: **reimplementing Docker** to learn how containers really work under the hood.
+
+**Plan:** build it in **Go** (or a more suitable stack if one fits better).
+
+`Go` `Containers`
+
+</td>
+<td width="42%">
+<img src="assets/project-container-runtime.svg" width="100%" alt="Docker, from scratch" />
+</td>
+</tr>
+
+<tr>
+<td width="42%">
+<img src="assets/project-find-your-pack.svg" width="100%" alt="Find Your Pack" />
+</td>
+<td width="58%">
+
 ### 🐺 Find Your Pack
 A **real-time icebreaker game** for live events, with QR-based check-in.
 
@@ -175,41 +194,6 @@ A **real-time icebreaker game** for live events, with QR-based check-in.
 
 `Next.js` `TypeScript` `Supabase`
 
-</td>
-<td width="42%">
-<img src="assets/project-find-your-pack.svg" width="100%" alt="Find Your Pack" />
-</td>
-</tr>
-
-<tr>
-<td width="42%">
-<img src="assets/project-macro-tracker.svg" width="100%" alt="AI Macro Tracker" />
-</td>
-<td width="58%">
-
-### 🥗 AI Macro Tracker
-A **serverless meal-logging workflow** built on iOS Shortcuts, Google Apps Script, Gemini and Sheets.
-
-**Highlights:** low-friction logging · automated nutrition tracking · testers wanted (iPhone + Google account).
-
-`iOS Shortcuts` `Apps Script` `Gemini`
-
-</td>
-</tr>
-
-<tr>
-<td width="58%">
-
-### 📦 unboxd.
-A **swap-first marketplace** for blind box collectors.
-
-**Highlights:** discovery · matching · collector-to-collector trade workflows.
-
-`PostgreSQL` `GoTrue` `ChromaDB`
-
-</td>
-<td width="42%">
-<img src="assets/project-unboxd.svg" width="100%" alt="unboxd." />
 </td>
 </tr>
 </table>
