@@ -1,6 +1,6 @@
 <!-- ===== HERO ===== -->
 <p align="center">
-  <img src="assets/banner.svg" width="100%" alt="Hi, I'm Timothy — Software Engineer · Malaysia" />
+  <img src="assets/banner.svg" width="100%" alt="Hi, I'm Timothy — Software Engineer · Kuala Lumpur" />
 </p>
 
 <!-- ===== CONTACTS ===== -->
