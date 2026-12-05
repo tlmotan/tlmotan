@@ -161,16 +161,16 @@ A **ride-matching engine** in **Go** that assigns nearby drivers to riders while
 <tr>
 <td width="58%">
 
-### 🐳 Docker, from scratch &nbsp;<img src="https://img.shields.io/badge/Upcoming-2f81f7?style=flat-square" alt="Upcoming" />
-My next project after Locus: **reimplementing Docker** to learn how containers really work under the hood.
+### 🔥 Ember &nbsp;<img src="https://img.shields.io/badge/Upcoming-2f81f7?style=flat-square" alt="Upcoming" />
+My next project after Locus: a **Redis-inspired in-memory key-value database** written from scratch in **Go**, to learn how database internals really work.
 
-**Plan:** build it in **Go** (or a more suitable stack if one fits better).
+**Plan:** RESP2 over TCP · concurrent clients · TTL expiry · LRU eviction · AOF persistence and crash recovery.
 
-`Go` `Containers`
+`Go` `Databases` `Concurrency` `Systems Design`
 
 </td>
 <td width="42%">
-<img src="assets/project-container-runtime.svg" width="100%" alt="Docker, from scratch" />
+<img src="assets/project-ember.svg" width="100%" alt="Ember: Redis, from scratch" />
 </td>
 </tr>
 
@@ -181,7 +181,7 @@ My next project after Locus: **reimplementing Docker** to learn how containers r
 <td width="58%">
 
 ### 🐺 Find Your Pack
-A **real-time icebreaker game** for live events, with QR-based check-in.go
+A **real-time icebreaker game** for live events, with QR-based check-in.
 
 **Highlights:** handled 100+ concurrent players · Supabase Realtime · QR check-in.
 
