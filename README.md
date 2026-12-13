@@ -18,15 +18,12 @@
 <!-- ===== ABOUT ===== -->
 <p><img src="assets/h-about.svg" width="100%" alt="About Me" /></p>
 
-- 🎓 &nbsp;Computer Science (Advanced) student at **Monash University Malaysia**
-- 🔭 &nbsp;Interested in **backend systems · distributed systems · developer tooling**
-- 🛠️ &nbsp;Currently building **[Locus](https://github.com/tlmotan/locus)**, a ride-matching engine in Go
-- 🌱 &nbsp;Currently learning **Go · .NET · Spring Boot · C++**, plus deep learning, concurrency and multithreading
-- 🤝 &nbsp;Looking to collaborate on **open-source projects** and **hackathons**
-- 🧪 &nbsp;Looking for **testers** for my macro tracker (iPhone + Google account) — open an issue or DM me!
-- 💬 &nbsp;Ask me about **gym, calisthenics, Rubik's Cube**, machine learning, AI, mobile and web apps, Docker, AWS
-- 📺 &nbsp;I run a [YouTube channel](https://youtube.com/@timoetan) with 500+ subs, teaching skinny guys how to bulk up and build muscle like I did
-- ⚡ &nbsp;Fun fact: my Rubik's Cube personal best is **13.51 seconds** (I'm very rusty right now)
+- 🎓 I study **Computer Science (Advanced)** at **Monash University Malaysia**.
+- 💻 I’m a **Software Engineer Intern at Western Digital**.
+- 🔭 I’m building **[Locus](https://github.com/tlmotan/locus)**, a concurrent ride-matching engine in **Go**.
+- 🧠 I’m interested in **distributed systems, database internals and developer tooling**.
+- 🤝 I’d love to team up on **open-source projects** or at **hackathons**.
+- ⚡ I lift weights, make [fitness videos](https://youtube.com/@timoetan) and solve Rubik’s Cubes. My personal best is **13.51 seconds**.
 
 <br/>
 
@@ -37,6 +34,71 @@
 | :--- | :--- | :--- | :--- |
 | 💾 **Software Engineer Intern** | **[Western Digital](https://www.westerndigital.com)** | `C#` `ASP.NET` `Docker` | Nov 2026 – Feb 2027 |
 | 🖥️ **Full-Stack Developer Intern** | **[FXA Group](https://www.fxa-group.com/about-us)** | `Angular` `TypeScript` `Postman` `Highcharts` | Dec 2024 – Feb 2025 |
+
+<br/>
+
+<!-- ===== TECHNICAL LEADERSHIP ===== -->
+<p><img src="assets/h-leadership.svg" width="100%" alt="Technical Leadership" /></p>
+
+| Role | Organisation | Work arrangement | Period |
+| :--- | :--- | :--- | :--- |
+| 🤖 **Technical Team Lead** | **[RoboClub Monash University Malaysia](https://www.linkedin.com/company/roboclub-mum/posts/)** | `Part-time` `Remote` | Nov 2026 – Present |
+| 💻 **Technical Team, Software Department** | **[RoboClub Monash University Malaysia](https://www.linkedin.com/company/roboclub-mum/posts/)** | `Part-time` `On-site` | Aug 2026 – Present |
+
+**7th Kibo Robot Programming Challenge (2026/2027)**<br/>
+I lead a team of five developing software to guide Int-Ball2 through the International Space Station’s Kibo module.
+
+<sub>Kuala Lumpur, Malaysia · [RoboClub on Instagram](https://www.instagram.com/roboclub_mum/)</sub>
+
+<br/>
+
+<!-- ===== FEATURED PROJECTS ===== -->
+<p><img src="assets/h-projects.svg" width="100%" alt="Featured Projects" /></p>
+
+<table>
+<tr>
+<td width="42%">
+<a href="https://github.com/tlmotan/locus"><img src="assets/project-locus.svg" width="100%" alt="Locus" /></a>
+</td>
+<td width="58%">
+
+### 📍 Locus
+
+I built a **Go** engine that matches riders with the nearest available driver.
+
+With **100 riders competing for 5 drivers**, double-bookings occurred in 60–63 of 500 test runs. I put the availability check and reservation under one mutex, bringing that down to **0 of 500 runs**.
+
+<a href="https://github.com/tlmotan/locus"><img src="https://img.shields.io/badge/View%20Code-2f81f7?style=for-the-badge&logo=github&logoColor=white" alt="View Locus code" /></a>
+
+</td>
+</tr>
+
+<tr>
+<td width="42%">
+<a href="https://find-your-pack.vercel.app"><img src="assets/project-find-your-pack.svg" width="100%" alt="Find Your Pack" /></a>
+</td>
+<td width="58%">
+
+### 🐺 Find Your Pack
+
+I built a real-time icebreaker game that handled **100+ concurrent players** at a live event. Players join by scanning a QR code, and Supabase Realtime keeps the game in sync.
+
+`Next.js` `TypeScript` `Supabase`
+
+<a href="https://find-your-pack.vercel.app"><img src="https://img.shields.io/badge/Try%20Game-2f81f7?style=for-the-badge&logo=vercel&logoColor=white" alt="Try Find Your Pack" /></a>
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+<!-- ===== OPEN SOURCE ===== -->
+<p><img src="assets/h-open-source.svg" width="100%" alt="Open Source Contributions" /></p>
+
+**[Redis #16511 · Fix stale client memory reporting](https://github.com/redis/redis/pull/16511)** · Open pull request
+
+I traced a memory accounting bug in `CLIENT LIST` that could leave `omem-unshared` above `omem-shared` after Redis released reply data. I proposed a fix and added a regression test that reproduces the bug.
 
 <br/>
 
@@ -124,70 +186,6 @@
 <img src="https://img.shields.io/badge/Nginx-0a0e14?style=for-the-badge&logo=nginx&logoColor=2f81f7" alt="Nginx" />
 <img src="https://img.shields.io/badge/CMake-0a0e14?style=for-the-badge&logo=cmake&logoColor=2f81f7" alt="CMake" />
 
-
-</td>
-</tr>
-<tr>
-</tr>
-<tr>
-
-</tr>
-</table>
-
-<br/>
-
-<!-- ===== FEATURED PROJECTS ===== -->
-<p><img src="assets/h-projects.svg" width="100%" alt="Featured Projects" /></p>
-
-<table>
-<tr>
-<td width="42%">
-<a href="https://github.com/tlmotan/locus"><img src="assets/project-locus.svg" width="100%" alt="Locus" /></a>
-</td>
-<td width="58%">
-
-### 📍 Locus
-A **ride-matching engine** in **Go** that assigns nearby drivers to riders while preventing double-booking.
-
-**Highlights:** concurrency · reservations · matching logic · backend systems design.
-
-`Go` `Concurrency` `Systems Design`
-
-<a href="https://github.com/tlmotan/locus"><img src="https://img.shields.io/badge/View%20Project-2f81f7?style=for-the-badge&logo=github&logoColor=white" alt="View Project" /></a>
-
-</td>
-</tr>
-
-<tr>
-<td width="58%">
-
-### 🔥 Ember &nbsp;<img src="https://img.shields.io/badge/Upcoming-2f81f7?style=flat-square" alt="Upcoming" />
-My next project after Locus: a **Redis-inspired in-memory key-value database** written from scratch in **Go**, to learn how database internals really work.
-
-**Plan:** RESP2 over TCP · concurrent clients · TTL expiry · LRU eviction · AOF persistence and crash recovery.
-
-`Go` `Databases` `Concurrency` `Systems Design`
-
-</td>
-<td width="42%">
-<img src="assets/project-ember.svg" width="100%" alt="Ember: Redis, from scratch" />
-</td>
-</tr>
-
-<tr>
-<td width="42%">
-<a href="https://find-your-pack.vercel.app"><img src="assets/project-find-your-pack.svg" width="100%" alt="Find Your Pack" /></a>
-</td>
-<td width="58%">
-
-### 🐺 Find Your Pack
-A **real-time icebreaker game** for live events, with QR-based check-in.
-
-**Highlights:** handled 100+ concurrent players · Supabase Realtime · QR check-in.
-
-`Next.js` `TypeScript` `Supabase`
-
-<a href="https://find-your-pack.vercel.app"><img src="https://img.shields.io/badge/View%20Project-2f81f7?style=for-the-badge&logo=vercel&logoColor=white" alt="View Project" /></a>
 
 </td>
 </tr>
